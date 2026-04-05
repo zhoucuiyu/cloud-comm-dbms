@@ -1,0 +1,16 @@
+/vendor/
+/node_modules/
+/.env
+/.env.local
+/config/config.php
+/logs/*.log
+/public/uploads/*
+!/public/uploads/.gitkeep
+/storage/*.key
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.bak
+*.log
+composer.lock
